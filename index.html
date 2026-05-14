@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="container" class="container">
+
+        <!-- Main Room-->
+        <img id="background" src="Images/SafeRoom(Forward).png" alt="front">
+        <img src="Images/Depression(eye).png" id="dEye" alt="dEye">
+        <video id="depression" src="Images/Depression(Hiding).mp4"></video>
+
+
+        <button id="leftHallBtn" onclick="leftHall()">Enter</button>
+        <button id="rightHallBtn" onclick="rightHall()">Enter</button> 
+        <button onclick="topVent()" id="top" class="top">Vent</button>
+         <button onclick="leftDoor()" id="left" class="left">Left</button>
+        <button onclick="rightDoor()" id="right" class="right">Right</button>
+        <button onclick="back()" id="back" class="back">Back</button>
+
+        <!-- Left Room -->
+
+        <button id="turnAround" onclick="turnAround()">Turn Around</button>
+
+        <div id="flashlight"></div>
+
+        <audio id="cloth" src="Sounds/Clothes-Rustle.mp3"></audio>
+        <audio id="flash-sound" src="Sounds/Flashlight-Sound.mp3"></audio>
+
+        <img src="Images/Anxiety.png" alt="anxiety" id="anxiety">
+        <img src="Images/BundleBoxes.png" id="boxes" alt="boxes">
+        <img src="Images/Storage-Shelves.png" id="shelf" alt="shelf">
+        <img src="Images/StorageRoomBackground.png" alt="storageroom" id="storageRoom">
+        
+        <!-- Right Room -->
+
+        
+        <button id="shock" >Controlled Shock</button>
+         <img src="Images/displayRoom.png" alt="display" id="displayRoom">
+         <img src="Images/pride.png" alt="pride" id="pride">
+        <img src="Images/tablet.png" alt="tab" id="tab">
+        
+        <button onclick="tablet()" id="tablet" class="tablet">Tablet</button>
+        
+
+<div class="btn">
+            <button id="button1" class="holds">Hold Here</button>
+                    <button id="button2" class="holds">Hold Here</button>
+                    <button id="button3" class="holds">Hold Here</button>
+                    <button id="button4" class="holds">Hold Here</button>
+</div>
+        
+
+        <!-- Death Screens -->
+         <img class="deaths" id="depressionDeath" src="Images/Depression-Death.png" alt="Depression-Death">
+         <img class="deaths" id="anxietyDeath" src="Images/Anxiety-Death.png" alt="Anxiety-Death">
+         <img class="deaths" id="prideDeath" src="Images/Pride-Death.png" alt="Pride-Death">
+         <img class="deaths" id="slothDeath" src="Images/Sloth-Death.png" alt="Sloth-Death">
+        
+       
+        <!-- Misc -->
+        <audio id="walkSound" src="Sounds/Walking(player).mp3"></audio>
+        <video id="walk" src="Images/Hallway(walking).mp4" preload="auto"></video>
+        <audio id="ladder" src="Sounds/ladderClimb.mp3"></audio>
+        <audio id="openTab" src="Sounds/Tablet-Opening.mp3"></audio>
+        <audio id="wind" src="Sounds/Winding-Effect.mp3"></audio>
+        <audio id="zaps" src="Sounds/Zap.mp3"></audio>
+
+
+       
+    </div>
+     
+    
+
+    <script src="script1.js"></script>
+</body>
+</html>

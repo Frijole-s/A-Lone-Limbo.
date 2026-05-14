@@ -1,0 +1,269 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+  width:100%;
+ height:100vh; 
+  position:relative;
+  background-color: black;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+#background{
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+    border: 3px solid black;
+}   
+
+
+#displayRoom{
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+   /*  object-fit: cover; */
+    border: 3px solid black;
+}
+
+#storageRoom{
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+   /*  object-fit: cover; */
+    border: 3px solid black;      
+}
+
+#turnAround{
+
+    width: 75%;
+    height: 10%;
+    bottom: 2%;
+    left: calc(50% - 37.5%); 
+     display: none;
+    z-index: 101;
+}
+
+#flashlight {
+    display: none;
+     position: absolute;
+    width: 200vw;
+    height: 200vh;
+     left: 50%;
+    top: 50%;
+    background-image: radial-gradient(circle at center, transparent, #000 15%);
+    transform: translateX(50%) translateY(50%);
+    z-index: 100;
+}
+
+.deaths{
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* object-fit:cover; */
+    z-index: 105;
+}
+
+#boxes{
+    display: none;
+    width: 75%;
+    height: 75%;
+    left: calc(50% - 37.5%); 
+    top:  15%;
+    position: absolute;
+}
+
+#shelf{
+    display: none;
+    width: 75%;
+    height: 75%;
+    left: calc(50% - 37.5%); 
+    top:  15%;
+    position: absolute;
+}
+
+
+button{
+    color: grey;
+    /* width:  345px; */
+    border: none;
+    /* height: 100vh; */
+    position:absolute;
+    opacity: 15%;
+    cursor: inherit;
+}
+
+.left{
+    width: 15%;
+   height: 75%;
+   top:24%;
+    left: 5%;
+    z-index:1;
+}
+ .right{
+       
+   width: 15%;
+   height: 75%;
+   top:24%;
+   right:5%;
+   z-index:2;
+
+}
+
+.back{
+    display: none;
+     bottom:1px;
+   right:23%;
+   z-index:300;
+   height: 120px;
+   width: 55%;
+
+}
+
+.top{
+    width: 24%;
+    height: 15%;
+    top: 2%;
+    left: 38%; 
+}
+
+#leftHallBtn{
+    width: 42%;
+    height: 75%;
+    top: 5%;
+    left: 28%; 
+    display: none;
+}
+
+#rightHallBtn{
+    width: 42%;
+    height: 75%;
+    top: 5%;
+    left: 28%; 
+    display: none;
+}
+
+#tablet{
+    width: 25%;
+    height: 10%;
+    bottom: 1%;
+    left: 1%; 
+    display: none;
+}
+
+#tab{
+    display: none;
+    position: absolute;
+    top: 10%;
+    left: 25%;
+    height: 90%;
+
+}
+
+
+
+.btn{
+    position:absolute;
+       display: flex;
+       top: 1px;
+    left: 585px;
+     gap: 100vh; 
+     
+}
+.holds{
+    position: absolute;
+     width: 340px;
+    height: 100px;
+    display: none;
+  
+}
+
+#button1{
+     top:250px;
+     z-index:4;
+}
+
+#button2{
+     top:400px;
+     z-index:4;
+}
+
+#button3{
+     top:540px;
+     z-index:4;
+}
+
+#button4{
+     top:675px;
+     z-index:4;
+}
+
+#pride{
+    scale: 100%;
+    position: absolute;
+    display: none;
+    width: 750px;
+    height: 650px;
+}
+
+#shock{
+    width: 25%;
+    height: 10%;
+    bottom: 15%;
+    left: 1%; 
+    display: none;
+    z-index: 100;
+}
+
+#depression{
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+}
+
+#anxiety{
+    position: absolute;
+    width: 10%;
+    left: 200px;
+    top: 400px;
+    display: none;
+
+/* 
+3rd left 980 top 150
+4th left 700 top 200
+5th left 1000 top 480
+*/
+
+}
+
+#walk{
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit:fill;
+}
+
+#dEye{
+    width: 10%;
+    height: 10%;
+     top: 30%;
+    left: 44%; 
+    position:absolute;
+    display: none;
+}
+
+#walkSound{
+    display: none;
+    
+
+}
